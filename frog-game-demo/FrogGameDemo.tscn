@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bwf673llcbuus" path="res://character_body_2d.gd" id="1_psh40"]
 [ext_resource type="Texture2D" uid="uid://bjebwvj64gh83" path="res://icon.svg" id="2_rjqd2"]
+[ext_resource type="Texture2D" uid="uid://h0p2k1b56aag" path="res://frog.jpg" id="3_rjqd2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0e48y"]
 
@@ -14,12 +15,13 @@ size = Vector2(1153, 47)
 position = Vector2(125, 53)
 script = ExtResource("1_psh40")
 
-[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1991674884]
-scale = Vector2(0.25, 0.2421875)
-texture = ExtResource("2_rjqd2")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=767344761]
 shape = SubResource("RectangleShape2D_0e48y")
+
+[node name="Frog" type="Sprite2D" parent="CharacterBody2D" unique_id=208425504]
+position = Vector2(0, 3.8146973e-06)
+scale = Vector2(0.09803919, 0.10416669)
+texture = ExtResource("3_rjqd2")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=985117219]
 position = Vector2(125, 110)

@@ -2,8 +2,10 @@
 
 [ext_resource type="Script" uid="uid://bwf673llcbuus" path="res://character_body_2d.gd" id="1_wtcfe"]
 [ext_resource type="Texture2D" uid="uid://bjebwvj64gh83" path="res://icon.svg" id="2_0e48y"]
+[ext_resource type="Texture2D" uid="uid://kej7ryo2vmyf" path="res://frog.png" id="2_epypp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0e48y"]
+size = Vector2(61, 59)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_epypp"]
 size = Vector2(1153, 47)
@@ -15,8 +17,9 @@ position = Vector2(125, 53)
 script = ExtResource("1_wtcfe")
 
 [node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1991674884]
-scale = Vector2(0.25, 0.2421875)
-texture = ExtResource("2_0e48y")
+position = Vector2(-0.5, 0.5)
+scale = Vector2(0.07261905, 0.06868452)
+texture = ExtResource("2_epypp")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=767344761]
 shape = SubResource("RectangleShape2D_0e48y")
@@ -29,6 +32,6 @@ position = Vector2(457.5, 342.5)
 shape = SubResource("RectangleShape2D_epypp")
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D/CollisionShape2D" unique_id=1990433220]
-position = Vector2(-4.500023, -5.499999)
+position = Vector2(-0.5000229, -14.5)
 scale = Vector2(9.0078125, 0.14062496)
 texture = ExtResource("2_0e48y")
